@@ -2,12 +2,6 @@
 
 Un portfolio personnel moderne, interactif et minimaliste conçu avec **Next.js**, **TypeScript** et **Tailwind CSS**, mettant en valeur mes projets Full-Stack, ma stack technique et mon parcours.
 
-## 📸 Aperçu du Portfolio
-
-| Section Hero & Présentation | Galerie des Projets | Détails & Aperçu d'un Projet |
-| :---: | :---: | :---: |
-| ![Hero](./screenshots/hero.png) | ![Projets](./screenshots/projects.png) | ![Détail](./screenshots/detail.png) |
-
 ## ✨ Fonctionnalités Principales
 
 * **🎨 Design Épuré & Micro-interactions :** Interface soignée avec un curseur personnalisé (`InkCursor`), des animations fluides et une mise en page responsive.
@@ -61,7 +55,6 @@ PORTFOLIO-main/
 ├── public/
 │   ├── Khalifa_Chekkouch_CV.pdf
 │   └── screens/              # Captures d'écran des projets présentés
-├── screenshots/              # Captures d'écran du portfolio pour le README
 ├── Dockerfile                # Configuration Docker
 └── package.json
 ```
