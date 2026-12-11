@@ -9,7 +9,7 @@ export const profile = {
   email: "chekkouch.khalifa@gmail.com",
   github: "https://github.com/Khalifachekkouc",
   githubHandle: "Khalifachekkouc",
-  linkedin: "https://www.linkedin.com/in/khalifachekkouch-18b72b327",
+  linkedin: "https://www.linkedin.com/in/khalifa-chekkouch-18b72b327?utm_source=share_via&utm_content=profile&utm_medium=member_ios",
   cvUrl: "/Khalifa_Chekkouch_CV.pdf",
   manifesto: ["Software that", "keeps moving", "when the network doesn't."],
   intro:
